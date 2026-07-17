@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Recovery Analyzer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="theme.css">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Disaster Recovery Analyzer</h1>
+
+    <!-- INPUT CARD -->
+    <div class="card">
+
+        <label>Select City</label>
+        <select id="city">
+            <option value="delhi">Delhi</option>
+            <option value="chennai">Chennai</option>
+            <option value="jammu">Jammu</option>
+            <option value="jaisalmer">Jaisalmer</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="bangalore">Bangalore</option>
+            <option value="kolkata">Kolkata</option>
+            <option value="shimla">Shimla</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="lucknow">Lucknow</option>
+            <option value="guwahati">Guwahati</option>
+            <option value="ahmedabad">Ahmedabad</option>
+            <option value="srinagar">Srinagar</option>
+            <option value="pune">Pune</option>
+        </select>
+
+        <label>Disaster Type</label>
+        <select id="disaster">
+            <option value="normal">Normal</option>
+            <option value="flood">Flood</option>
+            <option value="earthquake">Earthquake</option>
+            <option value="cyclone">Cyclone</option>
+        </select>
+
+        <label>Workers</label>
+        <input type="number" id="workers" value="10">
+
+        <button onclick="runEstimator()">Analyze Recovery</button>
+
+    </div>
+
+    <!-- MAP -->
+    <h3>🗺️ Select City on Map</h3>
+    <div id="map"></div>
+
+    <!-- RESULT + CHART SIDE BY SIDE -->
+    <div class="result-container">
+
+        <!-- RESULT -->
+        <div class="card result-card">
+            <h2>📊 Analysis Result</h2>
+            <pre id="output">Run analysis...</pre>
+        </div>
+
+        <!-- CHART -->
+        <div class="card chart-card">
+            <h2>📈 Recovery Graph</h2>
+            <canvas id="chart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

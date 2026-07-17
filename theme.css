@@ -1,0 +1,109 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+        url("bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CONTAINER */
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 25px;
+}
+
+/* CARD */
+.card {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 20px auto;
+    width: 320px;
+    border-radius: 15px;
+}
+
+/* INPUTS */
+input, select {
+    width: 85%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    color: white;
+    cursor: pointer;
+}
+
+/* MAP */
+#map {
+    height: 300px;
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* RESULT TEXT */
+pre {
+    text-align: left;
+    white-space: pre-wrap;
+}
+
+
+.result-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* RESULT CARD */
+.result-card {
+    width: 400px;
+}
+
+/* CHART CARD */
+.chart-card {
+    width: 400px;
+}
+
+/* 🔥 MAKE CHART VISIBLE */
+canvas {
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .result-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
